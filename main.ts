@@ -8,18 +8,18 @@ before my thumb could think.
 
 It was me who told Mum you were—
 
-6:58. Two minutes.
-I watched the seconds change.
+6:58. Two minutes
+is a moth trapped under my tongue.
 The app said Sending in 1 min.
 6:59. My thumb found Cancel
 the way it finds your name.
 —pregnant, Jo. Not Tess.
 It asked if I was sure.
-I pressed the phone against my chest
-and held it there.
+I held the phone to my chest
+like something still breathing.
 
 7:04 you sent the group chat
-your first loaf — risen crooked,
+your first loaf, risen crooked,
 four exclamation marks.
 I gave it a heart.
 I gave it a heart.
@@ -31,8 +31,9 @@ It was me who told Mum you were—
 It was me who told Mum—
 It was me—
 
-Every Tuesday I carry it out to the kerb
-and bring the empty bin back in.`;
+Every Tuesday I drag the bin to the kerb.
+This Tuesday I delete the last three words,
+then stand there after the lorry has gone.`;
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", POEM, "utf8");
