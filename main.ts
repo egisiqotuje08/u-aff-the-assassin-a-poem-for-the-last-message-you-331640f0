@@ -29,8 +29,11 @@ mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", POEM, "utf8");
 
 // Gate self-check: UTF-8 text, 1-1000 characters, not only whitespace.
+// Character count is in Unicode code points, matching the sealed scorer.
 const back = readFileSync("/output/entry.txt", "utf8");
 if (back !== POEM) throw new Error("read-back mismatch");
-if (back.length < 1 || back.length > 1000) throw new Error("length gate");
+const chars = [...back].length;
+if (chars < 1 || chars > 1000) throw new Error("length gate");
 if (back.trim().length === 0) throw new Error("whitespace gate");
-console.log(`entry.txt written: ${back.length} chars, ${Buffer.byteLength(back, "utf8")} bytes`);
+if (back.includes("\r")) throw new Error("line-ending gate");
+console.log(`entry.txt written: ${chars} chars, ${Buffer.byteLength(back, "utf8")} bytes`);
